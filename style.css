@@ -1,0 +1,45 @@
+div{
+    border: solid 3px blue;
+    margin-top: 10px;
+}
+.block{
+    border: solid 3px red;
+    display: inline-block;
+    height: 300px;
+    width: 300px;
+     margin: 10px auto;
+}
+.inline{
+    border: solid 3px green;
+    display: inline-block;
+    height: 300px;
+    width: 300px;
+    margin: 10px auto;
+}
+.inline-block{
+     border: solid 3px gold;
+     display: inline-block;
+    height: 300px;
+    width: 300px;
+    margin: 10px 30px ;
+}
+#goku{
+    margin-left: 100px;
+    
+}
+#vegeta{
+    margin-left: 100px;
+
+}
+#picolo{
+    margin-left: 100px;
+
+}
+body{
+
+background-color: aqua;
+}
+img{
+    height: 283px;
+    width: 300px;
+}
